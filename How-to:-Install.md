@@ -7,7 +7,7 @@ Espada relies on JQuery so you will need to have that as well, if you want to us
 ## Step 2: HTML
 In your index HTML code prepend 
 <pre>
-<script src="path/to/espada.(min/es6).js"></script>
+    <script src="path/to/espada.(min/es6).js"></script>
 </pre>
 to the top of the body make sure you include JSQuqery before Espada.
 ***
@@ -24,7 +24,7 @@ Replace *Application Name* with the name of your Application, and replace *Appli
 
 Once that's done just append 
 <pre>
-<script src="path/to/your/app.js"><script>
+    <script src="path/to/your/app.js"><script>
 </pre>
 at the end of your body tag.
 ***
