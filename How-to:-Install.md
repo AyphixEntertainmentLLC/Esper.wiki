@@ -2,8 +2,8 @@
 To install Espada copy espada.js or espada.min.js into your web application, usually these will go into the js/ folder.
 Note: If you want to use the ES6 version copy over espada.es6.js or espada.es6.min.js into your web app usually into the j/ folder
 
-Espada relies on JQuery so you will need to have that as well, if you want to use the provided version just copy over the vendor folder from the provided js/ directory.  
-
+Espada relies on JQuery so you will need to have that as well, if you want to use the provided version just copy over the vendor folder from the provided js/ directory.
+***
 ## Step 2: HTML
 In your index HTML code prepend <script src="path/to/espada.(min/es6).js"></script> to the top of the body make sure you include JSQuqery before Espada.
 
@@ -16,6 +16,7 @@ Once you have your .js file you created open we need to first create our app you
 
     var your_var_name = new Application("{Application Name}", "{Application Folder}");
 
-Replace {Application Name} with the name of your Application, and replace {Application Folder} with your app's folder. (In the examples, we used "app")  
+Replace {Application Name} with the name of your Application, and replace {Application Folder} with your app's folder. (In the examples, we used "app")
+***
+## Step 4: Routes
 
-## Step 4: Routes 
