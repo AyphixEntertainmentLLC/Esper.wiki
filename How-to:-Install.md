@@ -7,7 +7,7 @@ Espada relies on JQuery so you will need to have that as well, if you want to us
 ***
 ## Step 2: HTML
 In your index HTML code prepend 
-    <script src="path/to/espada.(min/es6).js"></script>
+`<script src="path/to/espada.(min/es6).js"></script>`
 
 to the top of the body make sure you include JSQuqery before Espada.
 ***
