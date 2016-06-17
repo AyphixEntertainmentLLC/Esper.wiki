@@ -22,11 +22,11 @@ Replace *Application Name* with the name of your Application, and replace *Appli
 After you've created your application (Yes that's actually all there is to it!) we just need to now setup our routes.
 You can do that like this:
 <pre>
-    var routes = [
-        {
-            url: "/",
-            (optional)controller: *Controller*,
-            view: "*Application Folder*/views/your_html_or_php.(html/php)"
-        }
-    ];
+var routes = [
+    {
+        url: "/",
+        controller: *Controller*,
+        view: "*Application Folder*/views/your_html_or_php.(html/php)"
+    }
+];
 </pre>
