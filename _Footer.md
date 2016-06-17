@@ -1,1 +1,1 @@
-©Ayphix Entertainment LLC 2006-2016
+© Ayphix Entertainment LLC 2006-2016
