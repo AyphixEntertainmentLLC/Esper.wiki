@@ -14,9 +14,17 @@ Once that's done create a new javascript file, we used app.js once that's done a
 
 Once you have your .js file you created open we need to first create our app you do so like this:
 
-    var your_var_name = new Application("{Application Name}", "{Application Folder}");
+    var your_var_name = new Application("*Application Name*", "*Application Folder*");
 
-Replace {Application Name} with the name of your Application, and replace {Application Folder} with your app's folder. (In the examples, we used "app")
+Replace *Application Name* with the name of your Application, and replace *Application Folder* with your app's folder. (In the examples, we used "app")
 ***
 ## Step 4: Routes
-
+After you've created your application (Yes that's actually all there is to it!) we just need to now setup our routes.
+You can do that like this:
+    var routes = [
+        {
+            url: "/",
+            (optional)controller: *Controller*,
+            view: "*Application Folder*/views/your_html_or_php.(html/php)"
+        }
+    ];
