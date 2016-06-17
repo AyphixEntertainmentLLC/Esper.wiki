@@ -18,14 +18,12 @@ Once that's done create a new javascript file, we used app.js once that's done a
 
 Once you have your .js file you created open we need to first create our app you do so like this:
 
-    var your_var_name = new Application("*Application Name*", "*Application Folder*");
+`var your_var_name = new Application("*Application Name*", "*Application Folder*");`
 
 Replace *Application Name* with the name of your Application, and replace *Application Folder* with your app's folder. (In the examples, we used "app")
 
 Once that's done just append 
-<pre>
-    <script src="path/to/your/app.js"><script>
-</pre>
+`<script src="path/to/your/app.js"><script>`
 at the end of your body tag.
 ***
 ## Step 4: Routes
@@ -49,12 +47,12 @@ The controller is optional, we will have a whole section on routes later but for
 At a later date we will have a whole section on these, but for now we will focus on how to get views to show up in your index page.
 
 So how do we do that?
-<pre><view></pre>
+`<view>`
 
 "Seriously?" Yep that's it, you just put that HTML tag anywhere you want to have your view's put. Keep in mind you may only have ONE <view> tag or Espada will display an error on your page.
 
 ## Step 6: Starting the app
-<pre>your_var_name.start(your_routes_var);</pre>
+`your_var_name.start(your_routes_var);`
 
 "Quit joking around" no joke, that's all it takes.
 
