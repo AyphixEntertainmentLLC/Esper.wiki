@@ -6,9 +6,8 @@ Espada relies on JQuery so you will need to have that as well, if you want to us
 ***
 ## Step 2: HTML
 In your index HTML code prepend 
-<pre>
     <script src="path/to/espada.(min/es6).js"></script>
-</pre>
+
 to the top of the body make sure you include JSQuqery before Espada.
 ***
 ## Step3: Creating your App
