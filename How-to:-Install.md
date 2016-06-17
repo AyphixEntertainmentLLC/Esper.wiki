@@ -47,11 +47,13 @@ The controller is optional, we will have a whole section on routes later but for
 At a later date we will have a whole section on these, but for now we will focus on how to get views to show up in your index page.
 
 So how do we do that?
+
 `<view>`
 
 "Seriously?" Yep that's it, you just put that HTML tag anywhere you want to have your view's put. Keep in mind you may only have ONE <view> tag or Espada will display an error on your page.
 
 ## Step 6: Starting the app
+
 `your_var_name.start(your_routes_var);`
 
 "Quit joking around" no joke, that's all it takes.
