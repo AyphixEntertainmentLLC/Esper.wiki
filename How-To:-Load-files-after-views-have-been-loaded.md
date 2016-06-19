@@ -1,0 +1,1 @@
+In an effort to make things as easy as possible we added the `<onload>`. Tag this is an early build of the onload system, the syntax for it right now as follows `<onload type="(script/css)" src="path/to/file"></onload>`.
