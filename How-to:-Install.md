@@ -48,9 +48,9 @@ At a later date we will have a whole section on these, but for now we will focus
 
 So how do we do that?
 
-`<view>`
+`<view></view>`
 
-"Seriously?" Yep that's it, you just put that HTML tag anywhere you want to have your view's put. Keep in mind you may only have ONE <view> tag or Espada will display an error on your page.
+"Seriously?" Yep that's it, you just put that HTML tag anywhere you want to have your view's put. Keep in mind you may only have ONE <view> tag or Espada will display an error on your page. I noticed a issue with the short form version which as `<view>` for some reason it was wrapping everything below it. So to prevent this weirdness on some browsers we just close it ourselves.
 
 ## Step 6: Starting the app
 
